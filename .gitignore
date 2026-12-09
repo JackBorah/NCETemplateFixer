@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+results/
+courses.csv
+recorded_steps.py
+playwright/.auth/
+auth.json
